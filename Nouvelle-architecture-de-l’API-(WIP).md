@@ -15,11 +15,11 @@ These are type specs for network transmission only. Internal types on either end
 * **Name**
     * String of length 1-64, maybe exclude ‘\’ and other risky chars? Can’t be only whitespace.
 * **Seat**
-    * Number 0-3. Player in seat 0 is always with player in seat 2; 1 with 3.
+    * Integer 0-3. Player in seat 0 is always with player in seat 2; 1 with 3.
 * **Team**
-    * Number 0-1. Team 0 is always players in seats 0 and 2. Team 1 is players in seats 1 and 3.
+    * Integer 0-1. Team 0 is always players in seats 0 and 2. Team 1 is players in seats 1 and 3.
 * **Bid**
-    * Number 50-100, any number in that range that is also a multiple a 5 means the player is _bidding_ that amount. Any other number means they are _passing_.
+    * Integer 50-100, any number in that range that is also a multiple a 5 means the player is _bidding_ that amount. Any other number means they are _passing_.
 * **CardIndex**
     * String of length 2-3, consisting of the concatenation of a **CardColour** and **CardRank**.
 * **CardColour**
