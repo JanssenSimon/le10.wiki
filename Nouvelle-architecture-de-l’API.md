@@ -1,5 +1,7 @@
 _Ce document contient les spécifications de l’API du Jeu du 10._
 
+**STATUS: Draft**
+
 ## Game Phases
 ##### In lobby:
 0. lobby
